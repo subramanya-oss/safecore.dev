@@ -21,3 +21,18 @@ Without Task: `cd tools/docs && go run .` or `go run . build`. Needs Go 1.24 or 
 Lessons are Markdown files in `content/docs/security/`, listed in `content/docs/sidebar.json`.
 Page front matter keys: `title`, `subtitle`, `updated`, `layout`, `toc: off`, `copy-page: off`,
 `setup-agent: off`, `prompt-icons`, `prompt-button`.
+
+## Publishing
+
+Pushing a version tag builds the site and publishes it to GitHub Pages:
+
+```
+git tag v1.0.0
+git push origin v1.0.0
+```
+
+One-time setup in the repository settings:
+
+1. **Pages**: set the source to **GitHub Actions**, and the custom domain to `safecore.dev`.
+   Links start at `/`, so the site needs the custom domain to work.
+2. **Environments → github-pages**: allow deployments from tags matching `v*`.
