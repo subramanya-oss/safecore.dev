@@ -1,0 +1,31 @@
+# Tasks for working on Rig. Run `task` to list them. Needs https://taskfile.dev
+version: "3"
+
+tasks:
+  default:
+    desc: List the tasks
+    cmds:
+      - task --list
+    silent: true
+
+  test:
+    desc: Run every test
+    cmds:
+      - go test ./...
+
+  vet:
+    desc: Run go vet on every package
+    cmds:
+      - go vet ./...
+
+  docs:
+    desc: Serve the documentation site on http://localhost:8080/docs (PORT=9000 to change it)
+    dir: tools/docs
+    cmds:
+      - go run .
+
+  docs:build:
+    desc: Write the documentation site as static files into tools/docs/dist
+    dir: tools/docs
+    cmds:
+      - go run . build

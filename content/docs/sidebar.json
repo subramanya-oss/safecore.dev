@@ -1,0 +1,1213 @@
+[
+  {
+    "title": "Lessons",
+    "icon": "book",
+    "items": [
+      {
+        "title": "Cyber security",
+        "items": [
+          {
+            "title": "Overview",
+            "slug": "security/overview"
+          },
+          {
+            "title": "Working processes",
+            "items": [
+              {
+                "title": "Incident response",
+                "slug": "security/process-incident-response"
+              },
+              {
+                "title": "Threat modeling",
+                "slug": "security/process-threat-modeling"
+              },
+              {
+                "title": "Penetration testing",
+                "slug": "security/process-penetration-testing"
+              },
+              {
+                "title": "Vulnerability management",
+                "slug": "security/process-vulnerability-management"
+              }
+            ]
+          },
+          {
+            "title": "Reconnaissance",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-reconnaissance"
+              },
+              {
+                "title": "Active Scanning",
+                "slug": "security/active-scanning"
+              },
+              {
+                "title": "Gather Victim Host Information",
+                "slug": "security/t1592-gather-victim-host-information"
+              },
+              {
+                "title": "Gather Victim Identity Information",
+                "slug": "security/t1589-gather-victim-identity-information"
+              },
+              {
+                "title": "Gather Victim Network Information",
+                "slug": "security/t1590-gather-victim-network-information"
+              },
+              {
+                "title": "Gather Victim Org Information",
+                "slug": "security/t1591-gather-victim-org-information"
+              },
+              {
+                "title": "Phishing for Information",
+                "slug": "security/t1598-phishing-for-information"
+              },
+              {
+                "title": "Query Public AI Services",
+                "slug": "security/t1682-query-public-ai-services"
+              },
+              {
+                "title": "Search Closed Sources",
+                "slug": "security/t1597-search-closed-sources"
+              },
+              {
+                "title": "Search Open Technical Databases",
+                "slug": "security/t1596-search-open-technical-databases"
+              },
+              {
+                "title": "Search Open Websites/Domains",
+                "slug": "security/t1593-search-open-websites-domains"
+              },
+              {
+                "title": "Search Threat Vendor Data",
+                "slug": "security/t1681-search-threat-vendor-data"
+              },
+              {
+                "title": "Search Victim-Owned Websites",
+                "slug": "security/t1594-search-victim-owned-websites"
+              }
+            ]
+          },
+          {
+            "title": "Resource Development",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-resource-development"
+              },
+              {
+                "title": "Acquire Access",
+                "slug": "security/t1650-acquire-access"
+              },
+              {
+                "title": "Acquire Infrastructure",
+                "slug": "security/t1583-acquire-infrastructure"
+              },
+              {
+                "title": "Compromise Accounts",
+                "slug": "security/t1586-compromise-accounts"
+              },
+              {
+                "title": "Compromise Infrastructure",
+                "slug": "security/t1584-compromise-infrastructure"
+              },
+              {
+                "title": "Develop Capabilities",
+                "slug": "security/t1587-develop-capabilities"
+              },
+              {
+                "title": "Establish Accounts",
+                "slug": "security/t1585-establish-accounts"
+              },
+              {
+                "title": "Generate Content",
+                "slug": "security/t1683-generate-content"
+              },
+              {
+                "title": "Obtain Capabilities",
+                "slug": "security/t1588-obtain-capabilities"
+              },
+              {
+                "title": "Stage Capabilities",
+                "slug": "security/t1608-stage-capabilities"
+              }
+            ]
+          },
+          {
+            "title": "Initial Access",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-initial-access"
+              },
+              {
+                "title": "Content Injection",
+                "slug": "security/t1659-content-injection"
+              },
+              {
+                "title": "Drive-by Compromise",
+                "slug": "security/t1189-drive-by-compromise"
+              },
+              {
+                "title": "Exploit Public-Facing Application",
+                "slug": "security/t1190-exploit-public-facing-application"
+              },
+              {
+                "title": "External Remote Services",
+                "slug": "security/t1133-external-remote-services"
+              },
+              {
+                "title": "Hardware Additions",
+                "slug": "security/t1200-hardware-additions"
+              },
+              {
+                "title": "Phishing",
+                "slug": "security/t1566-phishing"
+              },
+              {
+                "title": "Replication Through Removable Media",
+                "slug": "security/t1091-replication-through-removable-media"
+              },
+              {
+                "title": "Supply Chain Compromise",
+                "slug": "security/t1195-supply-chain-compromise"
+              },
+              {
+                "title": "Trusted Relationship",
+                "slug": "security/t1199-trusted-relationship"
+              },
+              {
+                "title": "Valid Accounts",
+                "slug": "security/t1078-valid-accounts"
+              },
+              {
+                "title": "Wi-Fi Networks",
+                "slug": "security/t1669-wi-fi-networks"
+              }
+            ]
+          },
+          {
+            "title": "Execution",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-execution"
+              },
+              {
+                "title": "BITS Jobs",
+                "slug": "security/t1197-bits-jobs"
+              },
+              {
+                "title": "Cloud Administration Command",
+                "slug": "security/t1651-cloud-administration-command"
+              },
+              {
+                "title": "Command and Scripting Interpreter",
+                "slug": "security/t1059-command-and-scripting-interpreter"
+              },
+              {
+                "title": "Container Administration Command",
+                "slug": "security/t1609-container-administration-command"
+              },
+              {
+                "title": "Deploy Container",
+                "slug": "security/t1610-deploy-container"
+              },
+              {
+                "title": "Direct Prompt Injection",
+                "slug": "security/t1699-direct-prompt-injection"
+              },
+              {
+                "title": "ESXi Administration Command",
+                "slug": "security/t1675-esxi-administration-command"
+              },
+              {
+                "title": "Exploitation for Client Execution",
+                "slug": "security/t1203-exploitation-for-client-execution"
+              },
+              {
+                "title": "Hijack Execution Flow",
+                "slug": "security/t1574-hijack-execution-flow"
+              },
+              {
+                "title": "Indirect Prompt Injection",
+                "slug": "security/t1698-indirect-prompt-injection"
+              },
+              {
+                "title": "Input Injection",
+                "slug": "security/t1674-input-injection"
+              },
+              {
+                "title": "Inter-Process Communication",
+                "slug": "security/t1559-inter-process-communication"
+              },
+              {
+                "title": "Native API",
+                "slug": "security/t1106-native-api"
+              },
+              {
+                "title": "Poisoned Pipeline Execution",
+                "slug": "security/t1677-poisoned-pipeline-execution"
+              },
+              {
+                "title": "Scheduled Task/Job",
+                "slug": "security/t1053-scheduled-task-job"
+              },
+              {
+                "title": "Serverless Execution",
+                "slug": "security/t1648-serverless-execution"
+              },
+              {
+                "title": "Shared Modules",
+                "slug": "security/t1129-shared-modules"
+              },
+              {
+                "title": "Software Deployment Tools",
+                "slug": "security/t1072-software-deployment-tools"
+              },
+              {
+                "title": "System Services",
+                "slug": "security/t1569-system-services"
+              },
+              {
+                "title": "Trusted Developer Utilities Proxy Execution",
+                "slug": "security/t1127-trusted-developer-utilities-proxy-execution"
+              },
+              {
+                "title": "User Execution",
+                "slug": "security/t1204-user-execution"
+              },
+              {
+                "title": "Windows Management Instrumentation",
+                "slug": "security/t1047-windows-management-instrumentation"
+              }
+            ]
+          },
+          {
+            "title": "Persistence",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-persistence"
+              },
+              {
+                "title": "Account Manipulation",
+                "slug": "security/t1098-account-manipulation"
+              },
+              {
+                "title": "BITS Jobs",
+                "slug": "security/t1197-bits-jobs"
+              },
+              {
+                "title": "Boot or Logon Autostart Execution",
+                "slug": "security/t1547-boot-or-logon-autostart-execution"
+              },
+              {
+                "title": "Boot or Logon Initialization Scripts",
+                "slug": "security/t1037-boot-or-logon-initialization-scripts"
+              },
+              {
+                "title": "Cloud Application Integration",
+                "slug": "security/t1671-cloud-application-integration"
+              },
+              {
+                "title": "Compromise Host Software Binary",
+                "slug": "security/t1554-compromise-host-software-binary"
+              },
+              {
+                "title": "Create Account",
+                "slug": "security/t1136-create-account"
+              },
+              {
+                "title": "Create or Modify System Process",
+                "slug": "security/t1543-create-or-modify-system-process"
+              },
+              {
+                "title": "Event Triggered Execution",
+                "slug": "security/t1546-event-triggered-execution"
+              },
+              {
+                "title": "Exclusive Control",
+                "slug": "security/t1668-exclusive-control"
+              },
+              {
+                "title": "External Remote Services",
+                "slug": "security/t1133-external-remote-services"
+              },
+              {
+                "title": "Implant Internal Image",
+                "slug": "security/t1525-implant-internal-image"
+              },
+              {
+                "title": "Modify Authentication Process",
+                "slug": "security/t1556-modify-authentication-process"
+              },
+              {
+                "title": "Modify Registry",
+                "slug": "security/t1112-modify-registry"
+              },
+              {
+                "title": "Office Application Startup",
+                "slug": "security/t1137-office-application-startup"
+              },
+              {
+                "title": "Power Settings",
+                "slug": "security/t1653-power-settings"
+              },
+              {
+                "title": "Pre-OS Boot",
+                "slug": "security/t1542-pre-os-boot"
+              },
+              {
+                "title": "Scheduled Task/Job",
+                "slug": "security/t1053-scheduled-task-job"
+              },
+              {
+                "title": "Server Software Component",
+                "slug": "security/t1505-server-software-component"
+              },
+              {
+                "title": "Software Extensions",
+                "slug": "security/t1176-software-extensions"
+              },
+              {
+                "title": "Traffic Signaling",
+                "slug": "security/t1205-traffic-signaling"
+              },
+              {
+                "title": "Valid Accounts",
+                "slug": "security/t1078-valid-accounts"
+              }
+            ]
+          },
+          {
+            "title": "Privilege Escalation",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-privilege-escalation"
+              },
+              {
+                "title": "Abuse Elevation Control Mechanism",
+                "slug": "security/t1548-abuse-elevation-control-mechanism"
+              },
+              {
+                "title": "Access Token Manipulation",
+                "slug": "security/t1134-access-token-manipulation"
+              },
+              {
+                "title": "Account Manipulation",
+                "slug": "security/t1098-account-manipulation"
+              },
+              {
+                "title": "Boot or Logon Autostart Execution",
+                "slug": "security/t1547-boot-or-logon-autostart-execution"
+              },
+              {
+                "title": "Boot or Logon Initialization Scripts",
+                "slug": "security/t1037-boot-or-logon-initialization-scripts"
+              },
+              {
+                "title": "Create or Modify System Process",
+                "slug": "security/t1543-create-or-modify-system-process"
+              },
+              {
+                "title": "Domain or Tenant Policy Modification",
+                "slug": "security/t1484-domain-or-tenant-policy-modification"
+              },
+              {
+                "title": "Escape to Host",
+                "slug": "security/t1611-escape-to-host"
+              },
+              {
+                "title": "Event Triggered Execution",
+                "slug": "security/t1546-event-triggered-execution"
+              },
+              {
+                "title": "Exploitation for Privilege Escalation",
+                "slug": "security/t1068-exploitation-for-privilege-escalation"
+              },
+              {
+                "title": "Process Injection",
+                "slug": "security/t1055-process-injection"
+              },
+              {
+                "title": "Scheduled Task/Job",
+                "slug": "security/t1053-scheduled-task-job"
+              },
+              {
+                "title": "Valid Accounts",
+                "slug": "security/t1078-valid-accounts"
+              }
+            ]
+          },
+          {
+            "title": "Stealth",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-stealth"
+              },
+              {
+                "title": "Access Token Manipulation",
+                "slug": "security/t1134-access-token-manipulation"
+              },
+              {
+                "title": "Anti-Automation Evasion",
+                "slug": "security/t1696-anti-automation-evasion"
+              },
+              {
+                "title": "BITS Jobs",
+                "slug": "security/t1197-bits-jobs"
+              },
+              {
+                "title": "Build Image on Host",
+                "slug": "security/t1612-build-image-on-host"
+              },
+              {
+                "title": "Debugger Evasion",
+                "slug": "security/t1622-debugger-evasion"
+              },
+              {
+                "title": "Delay Execution",
+                "slug": "security/t1678-delay-execution"
+              },
+              {
+                "title": "Deobfuscate/Decode Files or Information",
+                "slug": "security/t1140-deobfuscate-decode-files-or-information"
+              },
+              {
+                "title": "Direct Volume Access",
+                "slug": "security/t1006-direct-volume-access"
+              },
+              {
+                "title": "Execution Guardrails",
+                "slug": "security/t1480-execution-guardrails"
+              },
+              {
+                "title": "Exploitation for Stealth",
+                "slug": "security/t1211-exploitation-for-stealth"
+              },
+              {
+                "title": "Hide Artifacts",
+                "slug": "security/t1564-hide-artifacts"
+              },
+              {
+                "title": "Hijack Execution Flow",
+                "slug": "security/t1574-hijack-execution-flow"
+              },
+              {
+                "title": "Indicator Removal",
+                "slug": "security/t1070-indicator-removal"
+              },
+              {
+                "title": "Indirect Command Execution",
+                "slug": "security/t1202-indirect-command-execution"
+              },
+              {
+                "title": "Masquerading",
+                "slug": "security/t1036-masquerading"
+              },
+              {
+                "title": "Obfuscated Files or Information",
+                "slug": "security/t1027-obfuscated-files-or-information"
+              },
+              {
+                "title": "Pre-OS Boot",
+                "slug": "security/t1542-pre-os-boot"
+              },
+              {
+                "title": "Process Injection",
+                "slug": "security/t1055-process-injection"
+              },
+              {
+                "title": "Reflective Code Loading",
+                "slug": "security/t1620-reflective-code-loading"
+              },
+              {
+                "title": "Rootkit",
+                "slug": "security/t1014-rootkit"
+              },
+              {
+                "title": "Selective Exclusion",
+                "slug": "security/t1679-selective-exclusion"
+              },
+              {
+                "title": "Social Engineering",
+                "slug": "security/t1684-social-engineering"
+              },
+              {
+                "title": "System Binary Proxy Execution",
+                "slug": "security/t1218-system-binary-proxy-execution"
+              },
+              {
+                "title": "System Script Proxy Execution",
+                "slug": "security/t1216-system-script-proxy-execution"
+              },
+              {
+                "title": "Template Injection",
+                "slug": "security/t1221-template-injection"
+              },
+              {
+                "title": "Traffic Signaling",
+                "slug": "security/t1205-traffic-signaling"
+              },
+              {
+                "title": "Trusted Developer Utilities Proxy Execution",
+                "slug": "security/t1127-trusted-developer-utilities-proxy-execution"
+              },
+              {
+                "title": "Unused/Unsupported Cloud Regions",
+                "slug": "security/t1535-unused-unsupported-cloud-regions"
+              },
+              {
+                "title": "Valid Accounts",
+                "slug": "security/t1078-valid-accounts"
+              },
+              {
+                "title": "Virtualization/Sandbox Evasion",
+                "slug": "security/t1497-virtualization-sandbox-evasion"
+              },
+              {
+                "title": "XSL Script Processing",
+                "slug": "security/t1220-xsl-script-processing"
+              }
+            ]
+          },
+          {
+            "title": "Defense Impairment",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-defense-impairment"
+              },
+              {
+                "title": "Disable or Modify System Firewall",
+                "slug": "security/t1686-disable-or-modify-system-firewall"
+              },
+              {
+                "title": "Disable or Modify Tools",
+                "slug": "security/t1685-disable-or-modify-tools"
+              },
+              {
+                "title": "Domain or Tenant Policy Modification",
+                "slug": "security/t1484-domain-or-tenant-policy-modification"
+              },
+              {
+                "title": "Downgrade Attack",
+                "slug": "security/t1689-downgrade-attack"
+              },
+              {
+                "title": "Exploitation for Defense Impairment",
+                "slug": "security/t1687-exploitation-for-defense-impairment"
+              },
+              {
+                "title": "File and Directory Permissions Modification",
+                "slug": "security/t1222-file-and-directory-permissions-modification"
+              },
+              {
+                "title": "Modify Authentication Process",
+                "slug": "security/t1556-modify-authentication-process"
+              },
+              {
+                "title": "Modify Cloud Compute Infrastructure",
+                "slug": "security/t1578-modify-cloud-compute-infrastructure"
+              },
+              {
+                "title": "Modify Cloud Resource Hierarchy",
+                "slug": "security/t1666-modify-cloud-resource-hierarchy"
+              },
+              {
+                "title": "Modify Registry",
+                "slug": "security/t1112-modify-registry"
+              },
+              {
+                "title": "Modify System Image",
+                "slug": "security/t1601-modify-system-image"
+              },
+              {
+                "title": "Network Boundary Bridging",
+                "slug": "security/t1599-network-boundary-bridging"
+              },
+              {
+                "title": "Plist File Modification",
+                "slug": "security/t1647-plist-file-modification"
+              },
+              {
+                "title": "Prevent Command History Logging",
+                "slug": "security/t1690-prevent-command-history-logging"
+              },
+              {
+                "title": "Rogue Domain Controller",
+                "slug": "security/t1207-rogue-domain-controller"
+              },
+              {
+                "title": "Safe Mode Boot",
+                "slug": "security/t1688-safe-mode-boot"
+              },
+              {
+                "title": "Subvert Trust Controls",
+                "slug": "security/t1553-subvert-trust-controls"
+              },
+              {
+                "title": "Weaken Encryption",
+                "slug": "security/t1600-weaken-encryption"
+              }
+            ]
+          },
+          {
+            "title": "Credential Access",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-credential-access"
+              },
+              {
+                "title": "Adversary-in-the-Middle",
+                "slug": "security/t1557-adversary-in-the-middle"
+              },
+              {
+                "title": "Brute Force",
+                "slug": "security/t1110-brute-force"
+              },
+              {
+                "title": "Credentials from Password Stores",
+                "slug": "security/t1555-credentials-from-password-stores"
+              },
+              {
+                "title": "Exploitation for Credential Access",
+                "slug": "security/t1212-exploitation-for-credential-access"
+              },
+              {
+                "title": "Forced Authentication",
+                "slug": "security/t1187-forced-authentication"
+              },
+              {
+                "title": "Forge Web Credentials",
+                "slug": "security/t1606-forge-web-credentials"
+              },
+              {
+                "title": "Input Capture",
+                "slug": "security/t1056-input-capture"
+              },
+              {
+                "title": "Modify Authentication Process",
+                "slug": "security/t1556-modify-authentication-process"
+              },
+              {
+                "title": "Multi-Factor Authentication Interception",
+                "slug": "security/t1111-multi-factor-authentication-interception"
+              },
+              {
+                "title": "Multi-Factor Authentication Request Generation",
+                "slug": "security/t1621-multi-factor-authentication-request-generation"
+              },
+              {
+                "title": "Network Sniffing",
+                "slug": "security/t1040-network-sniffing"
+              },
+              {
+                "title": "OS Credential Dumping",
+                "slug": "security/t1003-os-credential-dumping"
+              },
+              {
+                "title": "Steal Application Access Token",
+                "slug": "security/t1528-steal-application-access-token"
+              },
+              {
+                "title": "Steal Application Specific Passwords",
+                "slug": "security/t1697-steal-application-specific-passwords"
+              },
+              {
+                "title": "Steal Web Session Cookie",
+                "slug": "security/t1539-steal-web-session-cookie"
+              },
+              {
+                "title": "Steal or Forge Authentication Certificates",
+                "slug": "security/t1649-steal-or-forge-authentication-certificates"
+              },
+              {
+                "title": "Steal or Forge Kerberos Tickets",
+                "slug": "security/t1558-steal-or-forge-kerberos-tickets"
+              },
+              {
+                "title": "Unsecured Credentials",
+                "slug": "security/t1552-unsecured-credentials"
+              }
+            ]
+          },
+          {
+            "title": "Discovery",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-discovery"
+              },
+              {
+                "title": "Account Discovery",
+                "slug": "security/t1087-account-discovery"
+              },
+              {
+                "title": "Application Window Discovery",
+                "slug": "security/t1010-application-window-discovery"
+              },
+              {
+                "title": "Browser Information Discovery",
+                "slug": "security/t1217-browser-information-discovery"
+              },
+              {
+                "title": "Cloud Infrastructure Discovery",
+                "slug": "security/t1580-cloud-infrastructure-discovery"
+              },
+              {
+                "title": "Cloud Service Dashboard",
+                "slug": "security/t1538-cloud-service-dashboard"
+              },
+              {
+                "title": "Cloud Service Discovery",
+                "slug": "security/t1526-cloud-service-discovery"
+              },
+              {
+                "title": "Cloud Storage Object Discovery",
+                "slug": "security/t1619-cloud-storage-object-discovery"
+              },
+              {
+                "title": "Container and Resource Discovery",
+                "slug": "security/t1613-container-and-resource-discovery"
+              },
+              {
+                "title": "Debugger Evasion",
+                "slug": "security/t1622-debugger-evasion"
+              },
+              {
+                "title": "Device Driver Discovery",
+                "slug": "security/t1652-device-driver-discovery"
+              },
+              {
+                "title": "Domain Trust Discovery",
+                "slug": "security/t1482-domain-trust-discovery"
+              },
+              {
+                "title": "File and Directory Discovery",
+                "slug": "security/t1083-file-and-directory-discovery"
+              },
+              {
+                "title": "Group Policy Discovery",
+                "slug": "security/t1615-group-policy-discovery"
+              },
+              {
+                "title": "Local Storage Discovery",
+                "slug": "security/t1680-local-storage-discovery"
+              },
+              {
+                "title": "Log Enumeration",
+                "slug": "security/t1654-log-enumeration"
+              },
+              {
+                "title": "Network Service Discovery",
+                "slug": "security/t1046-network-service-discovery"
+              },
+              {
+                "title": "Network Share Discovery",
+                "slug": "security/t1135-network-share-discovery"
+              },
+              {
+                "title": "Network Sniffing",
+                "slug": "security/t1040-network-sniffing"
+              },
+              {
+                "title": "Password Policy Discovery",
+                "slug": "security/t1201-password-policy-discovery"
+              },
+              {
+                "title": "Peripheral Device Discovery",
+                "slug": "security/t1120-peripheral-device-discovery"
+              },
+              {
+                "title": "Permission Groups Discovery",
+                "slug": "security/t1069-permission-groups-discovery"
+              },
+              {
+                "title": "Process Discovery",
+                "slug": "security/t1057-process-discovery"
+              },
+              {
+                "title": "Query Registry",
+                "slug": "security/t1012-query-registry"
+              },
+              {
+                "title": "Remote System Discovery",
+                "slug": "security/t1018-remote-system-discovery"
+              },
+              {
+                "title": "Software Discovery",
+                "slug": "security/t1518-software-discovery"
+              },
+              {
+                "title": "System Information Discovery",
+                "slug": "security/t1082-system-information-discovery"
+              },
+              {
+                "title": "System Location Discovery",
+                "slug": "security/t1614-system-location-discovery"
+              },
+              {
+                "title": "System Network Configuration Discovery",
+                "slug": "security/t1016-system-network-configuration-discovery"
+              },
+              {
+                "title": "System Network Connections Discovery",
+                "slug": "security/t1049-system-network-connections-discovery"
+              },
+              {
+                "title": "System Owner/User Discovery",
+                "slug": "security/t1033-system-owner-user-discovery"
+              },
+              {
+                "title": "System Service Discovery",
+                "slug": "security/t1007-system-service-discovery"
+              },
+              {
+                "title": "System Time Discovery",
+                "slug": "security/t1124-system-time-discovery"
+              },
+              {
+                "title": "Virtual Machine Discovery",
+                "slug": "security/t1673-virtual-machine-discovery"
+              },
+              {
+                "title": "Virtualization/Sandbox Evasion",
+                "slug": "security/t1497-virtualization-sandbox-evasion"
+              }
+            ]
+          },
+          {
+            "title": "Lateral Movement",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-lateral-movement"
+              },
+              {
+                "title": "Exploitation of Remote Services",
+                "slug": "security/t1210-exploitation-of-remote-services"
+              },
+              {
+                "title": "Internal Spearphishing",
+                "slug": "security/t1534-internal-spearphishing"
+              },
+              {
+                "title": "Lateral Tool Transfer",
+                "slug": "security/t1570-lateral-tool-transfer"
+              },
+              {
+                "title": "Remote Service Session Hijacking",
+                "slug": "security/t1563-remote-service-session-hijacking"
+              },
+              {
+                "title": "Remote Services",
+                "slug": "security/t1021-remote-services"
+              },
+              {
+                "title": "Replication Through Removable Media",
+                "slug": "security/t1091-replication-through-removable-media"
+              },
+              {
+                "title": "Software Deployment Tools",
+                "slug": "security/t1072-software-deployment-tools"
+              },
+              {
+                "title": "Taint Shared Content",
+                "slug": "security/t1080-taint-shared-content"
+              },
+              {
+                "title": "Use Alternate Authentication Material",
+                "slug": "security/t1550-use-alternate-authentication-material"
+              }
+            ]
+          },
+          {
+            "title": "Collection",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-collection"
+              },
+              {
+                "title": "Adversary-in-the-Middle",
+                "slug": "security/t1557-adversary-in-the-middle"
+              },
+              {
+                "title": "Archive Collected Data",
+                "slug": "security/t1560-archive-collected-data"
+              },
+              {
+                "title": "Audio Capture",
+                "slug": "security/t1123-audio-capture"
+              },
+              {
+                "title": "Automated Collection",
+                "slug": "security/t1119-automated-collection"
+              },
+              {
+                "title": "Browser Session Hijacking",
+                "slug": "security/t1185-browser-session-hijacking"
+              },
+              {
+                "title": "Clipboard Data",
+                "slug": "security/t1115-clipboard-data"
+              },
+              {
+                "title": "Data Staged",
+                "slug": "security/t1074-data-staged"
+              },
+              {
+                "title": "Data from Cloud Storage",
+                "slug": "security/t1530-data-from-cloud-storage"
+              },
+              {
+                "title": "Data from Configuration Repository",
+                "slug": "security/t1602-data-from-configuration-repository"
+              },
+              {
+                "title": "Data from Information Repositories",
+                "slug": "security/t1213-data-from-information-repositories"
+              },
+              {
+                "title": "Data from Local System",
+                "slug": "security/t1005-data-from-local-system"
+              },
+              {
+                "title": "Data from Network Shared Drive",
+                "slug": "security/t1039-data-from-network-shared-drive"
+              },
+              {
+                "title": "Data from Removable Media",
+                "slug": "security/t1025-data-from-removable-media"
+              },
+              {
+                "title": "Email Collection",
+                "slug": "security/t1114-email-collection"
+              },
+              {
+                "title": "Input Capture",
+                "slug": "security/t1056-input-capture"
+              },
+              {
+                "title": "Screen Capture",
+                "slug": "security/t1113-screen-capture"
+              },
+              {
+                "title": "Video Capture",
+                "slug": "security/t1125-video-capture"
+              }
+            ]
+          },
+          {
+            "title": "Command and Control",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-command-and-control"
+              },
+              {
+                "title": "Application Layer Protocol",
+                "slug": "security/t1071-application-layer-protocol"
+              },
+              {
+                "title": "Communication Through Removable Media",
+                "slug": "security/t1092-communication-through-removable-media"
+              },
+              {
+                "title": "Content Injection",
+                "slug": "security/t1659-content-injection"
+              },
+              {
+                "title": "Data Encoding",
+                "slug": "security/t1132-data-encoding"
+              },
+              {
+                "title": "Data Obfuscation",
+                "slug": "security/t1001-data-obfuscation"
+              },
+              {
+                "title": "Dynamic Resolution",
+                "slug": "security/t1568-dynamic-resolution"
+              },
+              {
+                "title": "Encrypted Channel",
+                "slug": "security/t1573-encrypted-channel"
+              },
+              {
+                "title": "Fallback Channels",
+                "slug": "security/t1008-fallback-channels"
+              },
+              {
+                "title": "Hide Infrastructure",
+                "slug": "security/t1665-hide-infrastructure"
+              },
+              {
+                "title": "Ingress Tool Transfer",
+                "slug": "security/t1105-ingress-tool-transfer"
+              },
+              {
+                "title": "Multi-Stage Channels",
+                "slug": "security/t1104-multi-stage-channels"
+              },
+              {
+                "title": "Non-Application Layer Protocol",
+                "slug": "security/t1095-non-application-layer-protocol"
+              },
+              {
+                "title": "Non-Standard Port",
+                "slug": "security/t1571-non-standard-port"
+              },
+              {
+                "title": "Protocol Tunneling",
+                "slug": "security/t1572-protocol-tunneling"
+              },
+              {
+                "title": "Proxy",
+                "slug": "security/t1090-proxy"
+              },
+              {
+                "title": "Remote Access Tools",
+                "slug": "security/t1219-remote-access-tools"
+              },
+              {
+                "title": "Traffic Signaling",
+                "slug": "security/t1205-traffic-signaling"
+              },
+              {
+                "title": "Web Service",
+                "slug": "security/t1102-web-service"
+              }
+            ]
+          },
+          {
+            "title": "Exfiltration",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-exfiltration"
+              },
+              {
+                "title": "AI-Enabled Exfiltration",
+                "slug": "security/t1700-ai-enabled-exfiltration"
+              },
+              {
+                "title": "Automated Exfiltration",
+                "slug": "security/t1020-automated-exfiltration"
+              },
+              {
+                "title": "Data Transfer Size Limits",
+                "slug": "security/t1030-data-transfer-size-limits"
+              },
+              {
+                "title": "Exfiltration Over Alternative Protocol",
+                "slug": "security/t1048-exfiltration-over-alternative-protocol"
+              },
+              {
+                "title": "Exfiltration Over C2 Channel",
+                "slug": "security/t1041-exfiltration-over-c2-channel"
+              },
+              {
+                "title": "Exfiltration Over Other Network Medium",
+                "slug": "security/t1011-exfiltration-over-other-network-medium"
+              },
+              {
+                "title": "Exfiltration Over Physical Medium",
+                "slug": "security/t1052-exfiltration-over-physical-medium"
+              },
+              {
+                "title": "Exfiltration Over Web Service",
+                "slug": "security/t1567-exfiltration-over-web-service"
+              },
+              {
+                "title": "Scheduled Transfer",
+                "slug": "security/t1029-scheduled-transfer"
+              },
+              {
+                "title": "Transfer Data to Cloud Account",
+                "slug": "security/t1537-transfer-data-to-cloud-account"
+              }
+            ]
+          },
+          {
+            "title": "Impact",
+            "items": [
+              {
+                "title": "Overview",
+                "slug": "security/tactic-impact"
+              },
+              {
+                "title": "Account Access Removal",
+                "slug": "security/t1531-account-access-removal"
+              },
+              {
+                "title": "Data Destruction",
+                "slug": "security/t1485-data-destruction"
+              },
+              {
+                "title": "Data Encrypted for Impact",
+                "slug": "security/t1486-data-encrypted-for-impact"
+              },
+              {
+                "title": "Data Manipulation",
+                "slug": "security/t1565-data-manipulation"
+              },
+              {
+                "title": "Defacement",
+                "slug": "security/t1491-defacement"
+              },
+              {
+                "title": "Disk Wipe",
+                "slug": "security/t1561-disk-wipe"
+              },
+              {
+                "title": "Email Bombing",
+                "slug": "security/t1667-email-bombing"
+              },
+              {
+                "title": "Endpoint Denial of Service",
+                "slug": "security/t1499-endpoint-denial-of-service"
+              },
+              {
+                "title": "Financial Theft",
+                "slug": "security/t1657-financial-theft"
+              },
+              {
+                "title": "Firmware Corruption",
+                "slug": "security/t1495-firmware-corruption"
+              },
+              {
+                "title": "Inhibit System Recovery",
+                "slug": "security/t1490-inhibit-system-recovery"
+              },
+              {
+                "title": "Network Denial of Service",
+                "slug": "security/t1498-network-denial-of-service"
+              },
+              {
+                "title": "Resource Hijacking",
+                "slug": "security/t1496-resource-hijacking"
+              },
+              {
+                "title": "Service Stop",
+                "slug": "security/t1489-service-stop"
+              },
+              {
+                "title": "System Shutdown/Reboot",
+                "slug": "security/t1529-system-shutdown-reboot"
+              }
+            ]
+          },
+          {
+            "title": "Attacks on AI",
+            "slug": "security/attacks-on-ai"
+          }
+        ]
+      }
+    ]
+  }
+]

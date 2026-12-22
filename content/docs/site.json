@@ -1,0 +1,26 @@
+{
+  "menus": [
+    {
+      "title": "Lessons",
+      "href": "/docs"
+    }
+  ],
+  "footer": {
+    "copyright": "ATT&CK content \u00a9 The MITRE Corporation."
+  },
+  "actions": [],
+  "agents": [
+    {
+      "name": "Terminal agents",
+      "icon": "claude-code"
+    },
+    {
+      "name": "Editor agents",
+      "icon": "cursor"
+    },
+    {
+      "name": "Chat apps",
+      "icon": "chatgpt"
+    }
+  ]
+}

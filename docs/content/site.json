@@ -1,0 +1,459 @@
+{
+  "banner": {
+    "title": "Example Docs 3.0 is out: see what changed",
+    "href": "/docs/reference/changelog"
+  },
+  "menus": [
+    {
+      "title": "Get started",
+      "href": "/docs/get-started/overview"
+    },
+    {
+      "title": "Guides",
+      "items": [
+        {
+          "title": "Writing content",
+          "href": "/docs/guides/writing-content",
+          "icon": "doc"
+        },
+        {
+          "title": "Colours and fonts",
+          "href": "/docs/guides/theming",
+          "icon": "palette"
+        },
+        {
+          "title": "Dark mode",
+          "href": "/docs/guides/dark-mode",
+          "icon": "moon"
+        },
+        {
+          "title": "Deploying",
+          "href": "/docs/guides/deploying",
+          "icon": "rocket"
+        }
+      ]
+    },
+    {
+      "title": "Reference",
+      "items": [
+        {
+          "title": "Configuration",
+          "href": "/docs/reference/configuration",
+          "icon": "gear"
+        },
+        {
+          "title": "Changelog",
+          "href": "/docs/reference/changelog",
+          "icon": "clock"
+        }
+      ]
+    },
+    {
+      "title": "Resources",
+      "items": [
+        {
+          "title": "Support",
+          "href": "#",
+          "icon": "help"
+        },
+        {
+          "title": "Community",
+          "href": "#",
+          "icon": "chat"
+        },
+        {
+          "title": "Status",
+          "href": "#",
+          "icon": "pulse"
+        },
+        {
+          "title": "Examples repo",
+          "href": "#",
+          "icon": "code"
+        }
+      ]
+    }
+  ],
+  "footer": {
+    "blurb": "Example Docs is a template. Replace this text, the links and the name with your own.",
+    "copyright": "© 2026 Example Project. Replace with your legal line.",
+    "columns": [
+      {
+        "title": "Company",
+        "links": [
+          {
+            "title": "About",
+            "href": "#"
+          },
+          {
+            "title": "Blog",
+            "href": "#"
+          },
+          {
+            "title": "Careers",
+            "href": "#"
+          },
+          {
+            "title": "Contact",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "Resources",
+        "links": [
+          {
+            "title": "Docs",
+            "href": "/docs"
+          },
+          {
+            "title": "Changelog",
+            "href": "/docs/reference/changelog"
+          },
+          {
+            "title": "Support",
+            "href": "#"
+          },
+          {
+            "title": "FAQs",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "Community",
+        "links": [
+          {
+            "title": "Discord",
+            "href": "#"
+          },
+          {
+            "title": "GitHub",
+            "href": "#"
+          },
+          {
+            "title": "X",
+            "href": "#"
+          },
+          {
+            "title": "YouTube",
+            "href": "#"
+          }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          {
+            "title": "Privacy",
+            "href": "#"
+          },
+          {
+            "title": "Terms",
+            "href": "#"
+          },
+          {
+            "title": "Security",
+            "href": "#"
+          }
+        ]
+      }
+    ],
+    "legal": [
+      {
+        "title": "Privacy notice",
+        "href": "#"
+      },
+      {
+        "title": "Terms of use",
+        "href": "#"
+      }
+    ]
+  },
+  "home": {
+    "title": "Example Docs",
+    "sub": "Learn to build and ship with the Example platform.",
+    "links": [
+      {
+        "title": "Quickstart",
+        "href": "/docs/get-started/quickstart"
+      },
+      {
+        "title": "Read the overview",
+        "href": "/docs/get-started/overview"
+      }
+    ],
+    "tabs": [
+      {
+        "name": "Agent prompt",
+        "text": "Set me up for Example. Fetch https://example.com/prompts/setup.md and follow it."
+      },
+      {
+        "name": "CLI",
+        "text": "go run . build"
+      }
+    ],
+    "sections": [
+      {
+        "title": "Start building",
+        "desc": "Add these to your project. Each one is a page you can edit.",
+        "cards": [
+          {
+            "label": "Content",
+            "title": "Write a page",
+            "desc": "Markdown files with a title and subtitle.",
+            "href": "/docs/guides/writing-content",
+            "pills": [
+              {
+                "title": "Elements",
+                "href": "/docs/guides/writing-content"
+              },
+              {
+                "title": "Callouts",
+                "href": "/docs/guides/writing-content"
+              }
+            ],
+            "size": "full",
+            "icon": "code"
+          },
+          {
+            "label": "Theming",
+            "title": "Change the look",
+            "desc": "Colours, fonts and dark mode.",
+            "href": "/docs/guides/theming",
+            "pills": [],
+            "size": "half",
+            "icon": "sun"
+          },
+          {
+            "label": "Deploy",
+            "title": "Ship the site",
+            "desc": "Static files or one binary.",
+            "href": "/docs/guides/deploying",
+            "pills": [],
+            "size": "half",
+            "icon": "bolt"
+          },
+          {
+            "label": "Concepts",
+            "title": "The object model",
+            "desc": "How pages, navigation and chrome fit together.",
+            "href": "/docs/concepts/object-model",
+            "pills": [],
+            "size": "half",
+            "icon": "book"
+          },
+          {
+            "label": "Search",
+            "title": "Add live search",
+            "desc": "Ship the built-in search index with every build.",
+            "href": "/docs/guides/writing-content",
+            "icon": "search",
+            "size": "half",
+            "pills": []
+          },
+          {
+            "label": "Content",
+            "title": "Add images",
+            "desc": "Drop files into static and reference them from Markdown.",
+            "href": "/docs/guides/writing-content",
+            "icon": "code",
+            "size": "half",
+            "pills": []
+          },
+          {
+            "label": "Reference",
+            "title": "Read the options",
+            "desc": "Every setting in site.json, with defaults.",
+            "href": "/docs/reference/configuration",
+            "icon": "book",
+            "size": "half",
+            "pills": []
+          }
+        ]
+      },
+      {
+        "title": "Frameworks",
+        "desc": "Quickstart guides for the stacks you already use.",
+        "kind": "tiles",
+        "visible": 9,
+        "tiles": [
+          {
+            "title": "Go",
+            "href": "/docs/guides/writing-content",
+            "icon": "terminal"
+          },
+          {
+            "title": "Node.js",
+            "href": "/docs/guides/writing-content",
+            "icon": "cube"
+          },
+          {
+            "title": "Python",
+            "href": "/docs/guides/writing-content",
+            "icon": "braces"
+          },
+          {
+            "title": "Rust",
+            "href": "/docs/guides/writing-content",
+            "icon": "gear"
+          },
+          {
+            "title": "Java",
+            "href": "/docs/guides/writing-content",
+            "icon": "layers"
+          },
+          {
+            "title": "Ruby",
+            "href": "/docs/guides/writing-content",
+            "icon": "cube"
+          },
+          {
+            "title": "PHP",
+            "href": "/docs/guides/writing-content",
+            "icon": "braces"
+          },
+          {
+            "title": ".NET",
+            "href": "/docs/guides/writing-content",
+            "icon": "layers"
+          },
+          {
+            "title": "Elixir",
+            "href": "/docs/guides/writing-content",
+            "icon": "branch"
+          },
+          {
+            "title": "Kotlin",
+            "href": "/docs/guides/writing-content",
+            "icon": "puzzle"
+          },
+          {
+            "title": "Swift",
+            "href": "/docs/guides/writing-content",
+            "icon": "cloud"
+          },
+          {
+            "title": "Deno",
+            "href": "/docs/guides/writing-content",
+            "icon": "globe"
+          }
+        ],
+        "cards": []
+      },
+      {
+        "title": "Integrations",
+        "desc": "Connect your tools so they can read and search the docs.",
+        "kind": "tiles",
+        "visible": 6,
+        "tiles": [
+          {
+            "title": "Editor A",
+            "href": "/docs/guides/writing-content",
+            "icon": "terminal"
+          },
+          {
+            "title": "Editor B",
+            "href": "/docs/guides/writing-content",
+            "icon": "braces"
+          },
+          {
+            "title": "Chat tool",
+            "href": "/docs/guides/writing-content",
+            "icon": "chat"
+          },
+          {
+            "title": "CLI tool",
+            "href": "/docs/guides/writing-content",
+            "icon": "terminal"
+          },
+          {
+            "title": "CI service",
+            "href": "/docs/guides/writing-content",
+            "icon": "branch"
+          },
+          {
+            "title": "Bot",
+            "href": "/docs/guides/writing-content",
+            "icon": "bot"
+          },
+          {
+            "title": "Notebook",
+            "href": "/docs/guides/writing-content",
+            "icon": "book"
+          },
+          {
+            "title": "Browser",
+            "href": "/docs/guides/writing-content",
+            "icon": "globe"
+          }
+        ],
+        "note": "Point your tool at the Markdown index to find any page.",
+        "snippet": "/llms.txt",
+        "cards": []
+      },
+      {
+        "title": "Guided paths",
+        "desc": "Longer walk-throughs, start to finish.",
+        "cards": [
+          {
+            "label": "",
+            "title": "Quickstart",
+            "desc": "Run the site locally and add your first page.",
+            "href": "/docs/get-started/quickstart",
+            "pills": [],
+            "icon": "book",
+            "size": "half"
+          },
+          {
+            "label": "",
+            "title": "Installation",
+            "desc": "Requirements and setup.",
+            "href": "/docs/get-started/installation",
+            "pills": [],
+            "icon": "bolt",
+            "size": "half"
+          },
+          {
+            "label": "",
+            "title": "Build a reactive page",
+            "desc": "Add live search with the built-in index.",
+            "href": "/docs/guides/writing-content",
+            "icon": "code",
+            "pills": [],
+            "size": "half"
+          }
+        ]
+      }
+    ]
+  },
+  "actions": [
+    {
+      "title": "Log in",
+      "href": "/docs"
+    },
+    {
+      "title": "Get started",
+      "href": "/docs/get-started/quickstart",
+      "primary": true
+    }
+  ],
+  "agents": [
+    {
+      "name": "Terminal agents",
+      "icon": "claude-code"
+    },
+    {
+      "name": "Editor agents",
+      "icon": "cursor"
+    },
+    {
+      "name": "Chat apps",
+      "icon": "chatgpt"
+    }
+  ],
+  "help": {
+    "title": "Need help?",
+    "text": "Join our [community forum](/docs/reference/changelog) to ask questions or see what others are building. For paid plan support options, see [Support](/docs/reference/configuration)."
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Get started",
+    "icon": "home",
+    "items": [
+      {
+        "title": "Overview",
+        "slug": "get-started/overview"
+      },
+      {
+        "title": "Quickstart",
+        "slug": "get-started/quickstart"
+      },
+      {
+        "title": "Installation",
+        "slug": "get-started/installation"
+      }
+    ]
+  },
+  {
+    "title": "Concepts",
+    "icon": "bolt",
+    "items": [
+      {
+        "title": "The object model",
+        "slug": "concepts/object-model"
+      }
+    ]
+  },
+  {
+    "title": "Postgres",
+    "icon": "code",
+    "items": [
+      {
+        "title": "Overview",
+        "slug": "postgres/overview"
+      }
+    ]
+  },
+  {
+    "title": "Products",
+    "icon": "code",
+    "items": [
+      {
+        "title": "Inference",
+        "slug": "products/inference"
+      },
+      {
+        "title": "Sandboxes",
+        "slug": "products/sandboxes"
+      },
+      {
+        "title": "Training",
+        "slug": "products/training"
+      }
+    ]
+  },
+  {
+    "title": "Guides",
+    "icon": "book",
+    "items": [
+      {
+        "title": "Writing content",
+        "slug": "guides/writing-content"
+      },
+      {
+        "title": "Component showcase",
+        "slug": "guides/components"
+      },
+      {
+        "title": "Animations and explainer",
+        "slug": "guides/animations"
+      },
+      {
+        "title": "Theming",
+        "items": [
+          {
+            "title": "Colours and fonts",
+            "slug": "guides/theming"
+          },
+          {
+            "title": "Dark mode",
+            "slug": "guides/dark-mode"
+          }
+        ]
+      },
+      {
+        "title": "Deploying",
+        "slug": "guides/deploying"
+      }
+    ]
+  },
+  {
+    "title": "Reference",
+    "icon": "code",
+    "items": [
+      {
+        "title": "Configuration",
+        "slug": "reference/configuration"
+      },
+      {
+        "title": "Changelog",
+        "slug": "reference/changelog"
+      }
+    ]
+  }
+]
