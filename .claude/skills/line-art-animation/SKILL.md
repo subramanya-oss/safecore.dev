@@ -21,7 +21,7 @@ before writing anything. Copied from
 - A full scene lives in `tools/docs/lineart/` and builds into `tools/docs/static/js/`
   (see `tools/docs/lineart/README.md`). Put it on a page with `::: lineart <name>`.
 - A simple three-step picture needs no code: `::: lineart storyboard` with one
-  `icon: label` per line. Icons are listed in `tools/docs/static/js/lineart-storyboard.js`.
+  `icon: label` per line. Icons are listed in `tools/docs/lineart/icons.ts`.
 
 ## How people judge this work
 
