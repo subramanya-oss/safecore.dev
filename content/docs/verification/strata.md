@@ -12,7 +12,9 @@ pipe:one middle form
 eye:solvers check
 :::
 
-Every verifier has to understand a language before it can check anything, and building that from scratch is slow work. [Strata](https://github.com/strata-org/Strata) is a shared foundation, written in Lean: you describe a language as a **dialect**, and it gets turned into questions a solver can answer.
+Say your team has a small language of its own, for access rules or workflows, and now you want to check programs written in it. Writing a verifier from scratch would take longer than the project.
+
+[Strata](https://github.com/strata-org/Strata) offers the other half ready-made. It is a shared foundation, written in Lean: you describe your language as a **dialect**, and it gets turned into questions a solver can answer.
 
 ## How it works
 
@@ -37,17 +39,8 @@ lake exe strata verify /path/to/Strata/Examples/SimpleProc.core.st
 
 The file name says which dialect it is written in: `.core.st` means Strata Core. When a condition cannot be met, you get the values that break it.
 
-## Who uses it, how and where
+## Who is behind it
 
-It is being built at Amazon Web Services. Byron Cook of AWS [describes](https://www.computerweekly.com/blog/CW-Developer-Network/AWS-bets-big-on-Lean-programming-language-to-bring-mathematical-guarantees-to-agentic-AI) it as a way to verify properties of code that AI agents generate and run.
+It is being built at Amazon Web Services. Byron Cook of AWS [describes](https://www.computerweekly.com/blog/CW-Developer-Network/AWS-bets-big-on-Lean-programming-language-to-bring-mathematical-guarantees-to-agentic-AI) it as a way to verify properties of code that AI agents generate and run. The idea of dialects is loosely borrowed from MLIR, a compiler framework.
 
-## One for, one against
-
-| For | Against |
-|---|---|
-| A new language or format can reuse the same checking engine | Early: its authors warn that things may break between changes |
-
-## Did you know?
-
-- The idea of dialects is loosely borrowed from MLIR, a compiler framework.
-- You can use it under either the Apache 2.0 or the MIT licence.
+Treat it as early work. Its authors warn that things may break between changes, so it suits an experiment better than a release gate. It is open source under Apache 2.0 or MIT, as you prefer.

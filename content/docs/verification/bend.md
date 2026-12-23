@@ -12,7 +12,9 @@ robot:AI writes proof
 shield:compiler checks
 :::
 
-Testing asks "did it work when we tried?". A **proof** says it works in every case, and a machine checks each step. Proofs used to be slow, specialist work. An assistant that can write them changes who can afford them: you state the rule, it does the labour, the checker refuses anything that does not add up.
+You ask an assistant to add one feature to a game, and it quietly lets the player walk through walls. No test covered walls. What if the rule "you cannot pass through a wall" were part of the program, and the build refused to finish until the assistant showed it still held?
+
+That is the promise of a **proof**: not "it worked when we tried", but "it holds in every case", with a machine checking each step. Proofs used to be slow, specialist work. An assistant that can write them changes who can afford them.
 
 ## Bend
 

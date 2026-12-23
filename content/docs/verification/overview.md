@@ -27,7 +27,7 @@ Nobody was careless in an unusual way. The code simply arrived faster than anyon
 | Model checking | Can these steps happen in an order that goes wrong? | A small model | [TLA+](/docs/verification/tla), [Quint](/docs/verification/quint) |
 | Proof | Does the rule hold in every case, checked by a machine? | A lot | [Lean](/docs/verification/lean), [Dafny](/docs/verification/dafny), [Verus](/docs/verification/verus), [Aeneas](/docs/verification/aeneas), [Strata](/docs/verification/strata), [Bend](/docs/verification/bend) |
 
-Each step down the table rules out more. None of them can tell you that you asked for the right thing.
+Lower rows ask more of you and can rule out more. None of them can tell you that you asked for the right thing.
 
 ## Where to start
 
@@ -40,8 +40,6 @@ flowchart LR
   C -->|Someone's life| F[Proof and a safety standard]
 ```
 
-Writing that rule down before the code is [spec-first work](/docs/verification/specs-kiro).
-
-Start with the sentence "this must never happen". For the bill: *the shares must add up to the total*. Every tool in this section is a different way of holding code to a sentence like that.
+Start with the sentence "this must never happen". For the bill: *the shares must add up to the total*. Every tool in this section is a different way of holding code to a sentence like that, and writing it before the code is [spec-first work](/docs/verification/specs-kiro).
 
 People who build aircraft have done this for decades, so it is worth [seeing how they work](/docs/verification/safety-critical) first.

@@ -12,7 +12,7 @@ robot:find a proof
 shield:Lean checks it
 :::
 
-[Lean](https://lean-lang.org) is both a programming language and a proof assistant. You write a function and a claim about it in the same file. If the proof does not add up, the file does not compile.
+Your tests pass. Your colleague asks, "for every input?" and you say "well, for the ones we tried". [Lean](https://lean-lang.org) lets you answer yes. It is a programming language and a proof assistant in one: you write a function, then a claim about it, and if the proof does not add up, the file does not compile.
 
 ## Use case: the middle of a range
 
@@ -48,23 +48,13 @@ theorem double_eq (n : Nat) : double n = 2 * n := by
     omega
 ```
 
-## Who uses it, how and where
+## Where you will meet it
 
-- **Mathematicians** build a shared library of proofs called *mathlib*.
-- **Amazon Web Services** models its Cedar authorization language in Lean, proves safety properties about the model, and tests the real Rust code against it.
-- **AI research**: Google DeepMind's AlphaProof wrote its proofs in Lean.
+Mathematicians are building a shared library of proofs in it, called *mathlib*. In 2021 the Fields medallist Peter Scholze had a new theorem he was not completely sure of, and asked the community to check it. They finished in July 2022.
 
-## One for, one against
+Engineers use it too. Amazon Web Services models its Cedar authorization language in Lean, proves safety properties about the model and tests the real Rust code against it. And when Google DeepMind's AlphaProof reached silver-medal level with AlphaGeometry 2 on the 2024 Mathematical Olympiad problems, its proofs were written in Lean.
 
-| For | Against |
-|---|---|
-| A small kernel checks every proof, so you need not trust whoever wrote it | Steep to learn, especially if proofs are new to you |
-
-## Did you know?
-
-- In 2024 AlphaProof, with AlphaGeometry 2, solved four of six International Mathematical Olympiad problems, a silver-medal score.
-- The Fields medallist Peter Scholze asked the community to check one of his hardest theorems in Lean. They did.
-- Lean is also a programming language, and much of Lean is written in Lean.
+The appeal in all three is the same: a small kernel checks every proof, so you need not trust whoever wrote it. The price is the learning curve, which is steep if proofs are new to you.
 
 ## With an assistant
 

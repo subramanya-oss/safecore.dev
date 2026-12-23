@@ -12,7 +12,9 @@ gear:verifier
 shield:ready to ship
 :::
 
-[Dafny](https://dafny.org) looks like an everyday language with two extra words: `requires` (what must be true going in) and `ensures` (what will be true coming out). Rustan Leino started it at Microsoft Research, and it is now developed with support from Amazon.
+You write a function, and before you have finished typing, your editor underlines a line: *this might not be true*. No test has run. [Dafny](https://dafny.org) has read your promise and found it cannot yet keep it.
+
+It looks like an everyday language with two extra words, `requires` (what must be true going in) and `ensures` (what will be true coming out). Rustan Leino started it at Microsoft Research, and Amazon now supports its development.
 
 ## Example: the middle of a range
 
@@ -31,11 +33,11 @@ dafny verify mid.dfy
 
 Change the body to `m := hi + 1;` and Dafny should refuse, pointing at the promise you broke. You write no proof here: a solver (Z3) does the work behind the screen.
 
-## Who uses it, how and where
+## In real projects
 
-- **Amazon Web Services** has used Dafny for security-related libraries, including its Encryption SDK.
-- **IronFleet**, a Microsoft Research project, used it to verify a working distributed key-value store.
-- Verified Dafny can be **turned into** C#, Java, Go, Python or JavaScript, so the checked code drops into an ordinary project.
+AWS publishes a version of its Encryption SDK written in Dafny. A Microsoft Research project called **IronFleet** used it to verify a working key-value store spread across several machines. Cedar, AWS's policy language, was first modelled in Dafny and later moved to [Lean](/docs/verification/lean).
+
+Verified Dafny can be **turned into** C#, Java, Go, Python or JavaScript, so the checked code drops into an ordinary project.
 
 ```mermaid
 flowchart LR
@@ -45,13 +47,6 @@ flowchart LR
   C --> D[Use it in your service]
 ```
 
-## One for, one against
+## Before you choose it
 
-| For | Against |
-|---|---|
-| Reads like normal code, so a team can start quickly | When the solver gets stuck, the reason can be hard to work out |
-
-## Did you know?
-
-- AWS's Cedar policy language was first modelled in Dafny, then moved to [Lean](/docs/verification/lean).
-- Dafny is a popular target for testing whether AI can write code **with** its proof, because a wrong proof is rejected automatically.
+A team can read it on the first day. The hard day comes later, when the solver gets stuck and cannot say clearly why.

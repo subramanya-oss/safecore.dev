@@ -41,21 +41,12 @@ flowchart LR
   D --> E[Your theorems]
 ```
 
-## Who uses it, how and where
+## Proof on real cryptography
 
-Microsoft is writing new cryptography for its **SymCrypt** library in safe Rust and [verifying it with Aeneas and Lean](https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/), including algorithms meant to resist quantum computers.
-
-## One for, one against
-
-| For | Against |
-|---|---|
-| Your Rust stays as it is, and the proofs live in Lean | Safe Rust only: no `unsafe`, no concurrency, and some kinds of loop are not supported yet |
+Microsoft is writing new cryptography for its **SymCrypt** library in safe Rust and [verifying it with Aeneas and Lean](https://www.microsoft.com/en-us/research/blog/verifying-rust-cryptography-in-symcrypt-from-standards-to-code/), including algorithms meant to resist quantum computers. The team reports using AI agents to write proofs, which Lean then checks. That is the safe way round: trust the checker, not the writer.
 
 ## Aeneas or Verus?
 
-With [Verus](/docs/verification/verus) you write promises inside the Rust and a solver does much of the work. With Aeneas the code is left alone and you prove things afterwards, with more effort and more control.
+With [Verus](/docs/verification/verus) you write promises inside the Rust and a solver does much of the work. With Aeneas the code stays as it is and you prove things afterwards, with more effort and more control.
 
-## Did you know?
-
-- Besides Lean, it can produce F*, Coq and HOL4. Lean and HOL4 are the most mature.
-- The SymCrypt team reports using AI agents to write proofs, which Lean then checks independently. That is the safe way round: trust the checker, not the writer.
+Aeneas handles safe Rust only. `unsafe` and concurrency are out, and some kinds of loop are not supported yet. Lean is not your only choice of target: F*, Coq and HOL4 work too, though Lean and HOL4 are the most mature.

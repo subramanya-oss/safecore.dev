@@ -12,7 +12,9 @@ gear:gates
 server:production
 :::
 
-A check that depends on someone remembering it will be skipped on the busiest day. Put it in the build.
+Friday, five o'clock. The fix is small, the assistant says it is fine, and someone wants to go home. Will anyone run the property tests by hand?
+
+Probably not. So do not ask them to: put the checks in the build, where they run whether or not anyone remembers.
 
 ## The flow
 

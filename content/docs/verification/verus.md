@@ -12,7 +12,9 @@ lock:add promises
 shield:verified
 :::
 
-Rust's compiler already stops whole families of memory bugs. It does not know whether your answer is **right**. [Verus](https://github.com/verus-lang/verus) adds that: you state what a function promises, and it checks every possible input before the program runs.
+Your Rust compiles. No dangling pointers, no data races. Then it charges a customer the wrong amount, because nothing told the compiler what the right amount was.
+
+[Verus](https://github.com/verus-lang/verus) fills that gap. You state what a function promises, and it checks every possible input before the program runs.
 
 ## Example: the middle of a range
 
@@ -39,19 +41,10 @@ verus mid.rs
 
 Write `(lo + hi) / 2` instead and Verus should reject it, because `lo + hi` might not fit in a `u32`. It checks real machine numbers, not ideal ones.
 
-## Who uses it, how and where
+## Where it fits
 
-It is mostly used for **systems code**, where a bug is expensive: storage, memory allocators, kernels and security components. It began as a research effort involving Carnegie Mellon University, Microsoft Research, VMware Research and others, and Microsoft and Amazon researchers work with it.
+It is aimed at **systems code**, where a bug is expensive: storage, memory allocators, kernels and security components. The 2023 paper that describes it was written by people from VMware Research, Carnegie Mellon University, Microsoft Research, ETH Zurich and UNSW Sydney.
 
-The usual approach is to verify the small part that everything depends on, and test the rest.
+The usual approach is to verify the small part that everything depends on, and test the rest. The promises are removed when the program is compiled, so they cost nothing while it runs.
 
-## One for, one against
-
-| For | Against |
-|---|---|
-| You stay in Rust: code, promises and proofs in one file | Young, and supports only part of Rust, so some code has to be rewritten |
-
-## Did you know?
-
-- The promises disappear when the program is compiled. They cost nothing while it runs.
-- Verus uses a solver, Z3, underneath. A hard proof often means helping it with a few extra lines.
+You stay in one language, which is the attraction. But Verus is young and covers only part of Rust, so expect to rewrite some code, and to help the solver (Z3 again) with a few extra lines on hard proofs.

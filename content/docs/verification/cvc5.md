@@ -14,7 +14,7 @@ eye:compare answers
 
 When one doctor cannot tell you what is wrong, you ask another. Solvers are the same: a question that leaves one stuck may take the other a second.
 
-[cvc5](https://cvc5.github.io) is an open-source solver built mainly by teams at Stanford University and the University of Iowa. It follows CVC4, part of a family of solvers that goes back decades.
+[cvc5](https://cvc5.github.io) is that second opinion: an open-source solver, led by teams at Stanford University and the University of Iowa, and the successor to CVC4.
 
 ## Example: the midpoint, in SMT-LIB
 
@@ -39,18 +39,10 @@ cvc5 mid.smt2
 
 The answer to expect is `sat`, followed by values of `lo` and `hi` that make `(lo + hi) / 2` wrong.
 
-## Who uses it, and how
+## Where it works quietly
 
-Amazon Web Services built a tool called **Zelkova** that turns access policies into logic and asks solvers questions such as "can anyone on the internet read this bucket?". It runs several solvers on the same question, including Z3 and cvc5's predecessor CVC4. You rarely see the solver: it sits underneath another tool.
+Amazon Web Services built a tool called **Zelkova** that turns access policies into logic and asks solvers questions such as "can anyone on the internet read this bucket?". It puts the same question to several, including Z3 and cvc5's predecessor CVC4. In 2022 AWS described going from about a thousand solver calls a day to a billion.
 
-## One for, one against
+What sets cvc5 apart is that it can hand you a **proof** with its answer, for another program to check. What you give up is company: you will find fewer examples to copy than for Z3.
 
-| For | Against |
-|---|---|
-| Can produce a proof with its answer, which another program can check | Smaller community than Z3, so fewer examples to copy |
-
-## Did you know?
-
-- Solvers have their own yearly competition, **SMT-COMP**.
-- In 2022 AWS described going from about a thousand solver calls a day to a billion.
-- "SMT" stands for *satisfiability modulo theories*: can these statements all be true, knowing how numbers, arrays or bits behave?
+The letters behind all this are **SMT**, *satisfiability modulo theories*: can these statements all be true, knowing how numbers, arrays or bits behave? Solvers compete on that every year, in an event called SMT-COMP.
