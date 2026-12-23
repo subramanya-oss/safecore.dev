@@ -1223,6 +1223,10 @@
                 "slug": "verification/safety-critical"
               },
               {
+                "title": "Specs first (Kiro)",
+                "slug": "verification/specs-kiro"
+              },
+              {
                 "title": "Property testing",
                 "slug": "verification/property-testing"
               },
