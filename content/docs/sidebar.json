@@ -1236,6 +1236,14 @@
             "slug": "verification/tla"
           },
           {
+            "title": "Quint",
+            "slug": "verification/quint"
+          },
+          {
+            "title": "Proving it with Lean",
+            "slug": "verification/lean"
+          },
+          {
             "title": "Proofs and Bend",
             "slug": "verification/bend"
           },

@@ -24,8 +24,8 @@ Nobody was careless in an unusual way. The code simply arrived faster than anyon
 | Property tests | Does this rule hold for many inputs I did not think of? | Little | [Property testing](/docs/verification/property-testing) |
 | Fuzzing | What input breaks it? | Machine time | [Fuzzing](/docs/verification/fuzzing) |
 | Solvers | Is there *any* value that breaks this calculation? | Some thought | [Asking a solver](/docs/verification/z3) |
-| Model checking | Can these steps happen in an order that goes wrong? | A small model | [TLA+](/docs/verification/tla) |
-| Proof | Does the rule hold in every case, checked by a machine? | A lot | [Proofs and Bend](/docs/verification/bend) |
+| Model checking | Can these steps happen in an order that goes wrong? | A small model | [TLA+](/docs/verification/tla), [Quint](/docs/verification/quint) |
+| Proof | Does the rule hold in every case, checked by a machine? | A lot | [Lean](/docs/verification/lean), [Bend](/docs/verification/bend) |
 
 Each step down the table rules out more. None of them can tell you that you asked for the right thing.
 
