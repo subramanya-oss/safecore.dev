@@ -1207,6 +1207,43 @@
             "slug": "security/attacks-on-ai"
           }
         ]
+      },
+      {
+        "title": "AI code quality",
+        "items": [
+          {
+            "title": "Overview",
+            "slug": "verification/overview"
+          },
+          {
+            "title": "What avionics already knew",
+            "slug": "verification/safety-critical"
+          },
+          {
+            "title": "Property testing",
+            "slug": "verification/property-testing"
+          },
+          {
+            "title": "Fuzzing",
+            "slug": "verification/fuzzing"
+          },
+          {
+            "title": "Asking a solver (Z3)",
+            "slug": "verification/z3"
+          },
+          {
+            "title": "TLA+ and model checking",
+            "slug": "verification/tla"
+          },
+          {
+            "title": "Proofs and Bend",
+            "slug": "verification/bend"
+          },
+          {
+            "title": "AI code to production",
+            "slug": "verification/pipeline"
+          }
+        ]
       }
     ]
   }
