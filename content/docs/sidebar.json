@@ -1235,6 +1235,10 @@
                 "slug": "verification/z3"
               },
               {
+                "title": "cvc5",
+                "slug": "verification/cvc5"
+              },
+              {
                 "title": "TLA+ and model checking",
                 "slug": "verification/tla"
               },
@@ -1245,6 +1249,14 @@
               {
                 "title": "Proving it with Lean",
                 "slug": "verification/lean"
+              },
+              {
+                "title": "Dafny",
+                "slug": "verification/dafny"
+              },
+              {
+                "title": "Verus",
+                "slug": "verification/verus"
               },
               {
                 "title": "Proofs and Bend",

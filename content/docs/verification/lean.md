@@ -48,6 +48,24 @@ theorem double_eq (n : Nat) : double n = 2 * n := by
     omega
 ```
 
+## Who uses it, how and where
+
+- **Mathematicians** build a shared library of proofs called *mathlib*.
+- **Amazon Web Services** models its Cedar authorization language in Lean, proves safety properties about the model, and tests the real Rust code against it.
+- **AI research**: Google DeepMind's AlphaProof wrote its proofs in Lean.
+
+## One for, one against
+
+| For | Against |
+|---|---|
+| A small kernel checks every proof, so you need not trust whoever wrote it | Steep to learn, especially if proofs are new to you |
+
+## Did you know?
+
+- In 2024 AlphaProof, with AlphaGeometry 2, solved four of six International Mathematical Olympiad problems, a silver-medal score.
+- The Fields medallist Peter Scholze asked the community to check one of his hardest theorems in Lean. They did.
+- Lean is also a programming language, and much of Lean is written in Lean.
+
 ## With an assistant
 
 ```mermaid
