@@ -52,6 +52,25 @@ CHECK_DEADLOCK FALSE
 
 The checker, TLC, comes with the [TLA+ tools](https://github.com/tlaplus/tlaplus). When `NeverOverdrawn` can be broken, it prints the steps that get there, one by one.
 
+## Without Java: everystate
+
+[everystate](https://github.com/mattzcarey/everystate) is a newer model checker that reads the same `.tla` and `.cfg` files and reports results the way TLC does. It is written in Rust and needs no Java.
+
+```bash
+npm install -g everystate
+everystate Lock.tla
+```
+
+It picks up `Lock.cfg` on its own. A broken invariant ends with exit code 12, as with TLC, so a build can stop on it.
+
+Its `conform` command is worth knowing when an assistant writes the real code: it takes a log of what your system actually did and checks it against the model.
+
+```bash
+everystate conform -trace run.jsonl Charge.tla
+```
+
+It does not match TLC everywhere. Its documentation lists the gaps, including that very large state spaces which TLC can handle by using the disk may not fit in memory.
+
 ## The fix
 
 Make checking and paying **one step**, so nobody can slip between them. In real code that is a transaction or a lock.
