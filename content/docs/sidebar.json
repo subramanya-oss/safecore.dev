@@ -1259,6 +1259,14 @@
                 "slug": "verification/verus"
               },
               {
+                "title": "Aeneas",
+                "slug": "verification/aeneas"
+              },
+              {
+                "title": "Strata",
+                "slug": "verification/strata"
+              },
+              {
                 "title": "Proofs and Bend",
                 "slug": "verification/bend"
               },

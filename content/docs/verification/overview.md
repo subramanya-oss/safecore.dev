@@ -25,7 +25,7 @@ Nobody was careless in an unusual way. The code simply arrived faster than anyon
 | Fuzzing | What input breaks it? | Machine time | [Fuzzing](/docs/verification/fuzzing) |
 | Solvers | Is there *any* value that breaks this calculation? | Some thought | [Z3](/docs/verification/z3), [cvc5](/docs/verification/cvc5) |
 | Model checking | Can these steps happen in an order that goes wrong? | A small model | [TLA+](/docs/verification/tla), [Quint](/docs/verification/quint) |
-| Proof | Does the rule hold in every case, checked by a machine? | A lot | [Lean](/docs/verification/lean), [Dafny](/docs/verification/dafny), [Verus](/docs/verification/verus), [Bend](/docs/verification/bend) |
+| Proof | Does the rule hold in every case, checked by a machine? | A lot | [Lean](/docs/verification/lean), [Dafny](/docs/verification/dafny), [Verus](/docs/verification/verus), [Aeneas](/docs/verification/aeneas), [Strata](/docs/verification/strata), [Bend](/docs/verification/bend) |
 
 Each step down the table rules out more. None of them can tell you that you asked for the right thing.
 
