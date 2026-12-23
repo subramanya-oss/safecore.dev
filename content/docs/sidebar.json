@@ -1235,6 +1235,10 @@
                 "slug": "verification/fuzzing"
               },
               {
+                "title": "Simulation testing (DST)",
+                "slug": "verification/simulation-testing"
+              },
+              {
                 "title": "Asking a solver (Z3)",
                 "slug": "verification/z3"
               },
