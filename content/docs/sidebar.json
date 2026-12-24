@@ -1344,6 +1344,10 @@
                 "slug": "ai-security/strix"
               },
               {
+                "title": "Decepticon",
+                "slug": "ai-security/decepticon"
+              },
+              {
                 "title": "ARTEX",
                 "slug": "ai-security/artex"
               }
