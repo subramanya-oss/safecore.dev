@@ -12,7 +12,9 @@ eye:analyse
 shield:no surprises
 :::
 
-Much of what keeps machines running is C, and nobody is going to rewrite it this year. [Frama-C](https://www.frama-c.com) works on it where it is. It is open source, developed at CEA List in France.
+You inherit forty thousand lines of C. It drives a pump, the author has left, and nobody is going to rewrite it this year. Where do you start?
+
+[Frama-C](https://www.frama-c.com) works on the code where it is. It is open source, developed at CEA List in France.
 
 ## Two ways in
 

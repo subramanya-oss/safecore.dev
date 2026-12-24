@@ -1259,6 +1259,26 @@
                 "slug": "verification/quint"
               },
               {
+                "title": "Alloy",
+                "slug": "verification/alloy"
+              },
+              {
+                "title": "P language",
+                "slug": "verification/p-language"
+              },
+              {
+                "title": "PRISM",
+                "slug": "verification/prism"
+              },
+              {
+                "title": "NuSMV and SMV",
+                "slug": "verification/nusmv"
+              },
+              {
+                "title": "mCRL2",
+                "slug": "verification/mcrl2"
+              },
+              {
                 "title": "Proving it with Lean",
                 "slug": "verification/lean"
               },
@@ -1287,6 +1307,14 @@
                 "slug": "verification/frama-c"
               },
               {
+                "title": "Event-B",
+                "slug": "verification/event-b"
+              },
+              {
+                "title": "KeYmaera X",
+                "slug": "verification/keymaera-x"
+              },
+              {
                 "title": "Verus",
                 "slug": "verification/verus"
               },
@@ -1305,6 +1333,19 @@
               {
                 "title": "AI code to production",
                 "slug": "verification/pipeline"
+              }
+            ]
+          },
+          {
+            "title": "Security agents",
+            "items": [
+              {
+                "title": "Strix",
+                "slug": "ai-security/strix"
+              },
+              {
+                "title": "ARTEX",
+                "slug": "ai-security/artex"
               }
             ]
           }
