@@ -1223,6 +1223,10 @@
                 "slug": "verification/safety-critical"
               },
               {
+                "title": "SPARK and Ada",
+                "slug": "verification/spark"
+              },
+              {
                 "title": "Specs first (Kiro)",
                 "slug": "verification/specs-kiro"
               },
@@ -1259,8 +1263,28 @@
                 "slug": "verification/lean"
               },
               {
+                "title": "Rocq (Coq)",
+                "slug": "verification/rocq"
+              },
+              {
+                "title": "Isabelle",
+                "slug": "verification/isabelle"
+              },
+              {
+                "title": "seL4 microkernel",
+                "slug": "verification/sel4"
+              },
+              {
                 "title": "Dafny",
                 "slug": "verification/dafny"
+              },
+              {
+                "title": "JML for Java",
+                "slug": "verification/jml"
+              },
+              {
+                "title": "Frama-C for C",
+                "slug": "verification/frama-c"
               },
               {
                 "title": "Verus",
