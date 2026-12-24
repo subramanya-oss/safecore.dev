@@ -12,6 +12,9 @@ robot:agents attack
 shield:you learn
 :::
 
+> [!IMPORTANT]
+> This page is for educational purposes only, not for any other activity.
+
 Your team says the office network is fine. What would someone do with a whole weekend inside it? A **red team** is people who answer that by playing the attacker, with permission.
 
 [Decepticon](https://github.com/BitterSecurity/Decepticon) is an open-source attempt to have AI agents do that job. Separate agents handle looking around, getting in, gaining more rights and moving between machines.
