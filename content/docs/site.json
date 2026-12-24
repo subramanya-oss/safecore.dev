@@ -1,10 +1,5 @@
 {
-  "menus": [
-    {
-      "title": "Lessons",
-      "href": "/docs"
-    }
-  ],
+  "menus": [],
   "footer": {
     "copyright": "ATT&CK content \u00a9 The MITRE Corporation."
   },
