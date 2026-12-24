@@ -1366,8 +1366,18 @@ kbd {
   line-height: 18px;
 }
 
-.site-footer__copy {
-  color: var(--faint) !important;
+.site-footer__brand:only-child {
+  grid-column: 1 / -1;
+}
+
+.site-footer__brand .site-footer__copy {
+  max-width: 760px;
+  padding: 14px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  color: var(--fg);
+  font-size: 14px;
+  line-height: 22px;
 }
 
 .site-footer__col h2 {
